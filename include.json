@@ -7,5 +7,6 @@
   {"repository": "beolink/HA-Solis-Webcontrol", "reason": "not in GitHub's code search; repository created 2026-12-05"},
   {"repository": "beolink/ha-ctek-control", "reason": "not in GitHub's code search; repository created 2026-09-01"},
   {"repository": "beolink/ha-ferroamp-control", "reason": "not in GitHub's code search; repository created 2026-05-20"},
-  {"repository": "beolink/ha-intellipool", "reason": "not in GitHub's code search; repository created 2026-05-21"}
+  {"repository": "beolink/ha-intellipool", "reason": "not in GitHub's code search; repository created 2026-05-21"},
+  {"repository": "beolink/HA-Tuya-Local-Easyconf", "reason": "published 2026-12-23; GitHub's code search can leave a new repository out for weeks"}
 ]
